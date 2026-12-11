@@ -25,20 +25,20 @@ export const TeamSection = () => {
   const teamList: TeamProps[] = [
     {
       imageUrl: "https://i.pravatar.cc/250?img=58",
-      firstName: "Leo",
-      lastName: "Miranda",
-      positions: ["Vue Fronted Developer", "Creator Of This Website"],
+      firstName: "Sharmila",
+      lastName: "S",
+      positions: ["Full-Stack & ML Engineer", "Creator Of This Website"],
       socialNetworks: [
         {
           name: "LinkedIn",
-          url: "https://www.linkedin.com/in/leopoldo-miranda/",
+          url: "https://www.linkedin.com/in/sharmila-s-b65962253/",
         },
         {
           name: "Github",
-          url: "https://github.com/leoMirandaa",
+          url: "https://github.com/Sharmila-Sivakumar",
         },
         {
-          name: "X",
+          name: "",
           url: "https://x.com/leo_mirand4",
         },
       ],

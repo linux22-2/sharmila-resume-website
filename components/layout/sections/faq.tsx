@@ -13,32 +13,32 @@ interface FAQProps {
 
 const FAQList: FAQProps[] = [
   {
-    question: "Is this template free?",
-    answer: "Yes. It is a free NextJS Shadcn template.",
+    question: "What roles are you looking for, and are you open to relocation?",
+    answer: "I am a 2026 B.E. Computer Science and Engineering graduate from Panimalar Engineering College, Chennai, actively seeking entry-level opportunities in Frontend Development, Java Web Development, or Software Engineering. I am open to relocating for the right role.",
     value: "item-1",
   },
   {
-    question: "Duis aute irure dolor in reprehenderit in voluptate velit?",
+    question: "What is your core technical stack?",
     answer:
-      "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint labore quidem quam consectetur sapiente, iste rerum reiciendis animi nihil nostrum sit quo, modi quod.",
+      "I am proficient in HTML, CSS, JavaScript, and TypeScript. I have experience with React, Next.js, and various frontend libraries and frameworks.",
     value: "item-2",
   },
   {
     question:
-      "Lorem ipsum dolor sit amet Consectetur natus dolor minus quibusdam?",
+      "Do you have practical internship experience?",
     answer:
-      "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore qui nostrum reiciendis veritatis.",
+      "Yes. I completed two Web Development internships—at Apex Planet Software Pvt. Ltd. (June–July 2025), where I built responsive web apps using DOM manipulation, API integration, and cross-browser testing, and at Pantech eLearning (June 2024), focusing on frontend page structure and client-side interactivity. I also completed the ServiceNow University Virtual Internship and earned a ServiceNow Micro-Certification.",
     value: "item-3",
   },
   {
-    question: "Excepteur sint occaecat cupidata non proident sunt?",
-    answer: "Lorem ipsum dolor sit amet consectetur, adipisicing elit.",
+    question: "What are your standout projects?",
+    answer: "Smart Neural Detection of Hate Speech in Cyberbullying: A full-stack web application built with HTML, CSS, Java, JSP, Servlets, MySQL, and NLP/ML classification models to detect hate speech in social media text.",
     value: "item-4",
   },
   {
     question:
-      "Enim ad minim veniam, quis nostrud exercitation ullamco laboris?",
-    answer: "consectetur adipisicing elit. Sint labore.",
+      "How can recruiters or collaborators contact you?",
+    answer: "You can reach me directly by email at sharmilasivakumar714@gmail.com or by phone at 6381608560. You can also review my code on GitHub (github.com/Sharmila-Sivakumar) or connect with me on LinkedIn (linkedin.com/in/sharmila-s-b65962253).",
     value: "item-5",
   },
 ];

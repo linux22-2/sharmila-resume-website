@@ -13,37 +13,37 @@ const featureList: FeaturesProps[] = [
     icon: "TabletSmartphone",
     title: "Mobile Friendly",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam, consectetur.",
+      "Mobile-friendly responsive webpages automatically adjust their layout, images, and text sizes to look great on any device screen.",
   },
   {
     icon: "BadgeCheck",
-    title: "Social Proof",
+    title: "Strong Codes",
     description:
-      "Lorem ipsum dolor sit amet consectetur. Natus consectetur, odio ea accusamus aperiam.",
+      "Strong enterprise programming languages like Java or Python enforce strict types and clear architecture.",
   },
   {
     icon: "Goal",
-    title: "Targeted Content",
+    title: "Time management",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. odio ea accusamus aperiam.",
+      "Effective time management helps teams prioritize daily tasks, avoid delays, and consistently deliver projects on schedule.",
   },
   {
     icon: "PictureInPicture",
-    title: "Strong Visuals",
+    title: "Deployment",
     description:
-      "Lorem elit. A odio velit cum aliquam. Natus consectetur dolores, odio ea accusamus aperiam.",
+      "Smooth deployment and disciplined time management help teams release updates reliably and complete tasks on schedule.",
   },
   {
     icon: "MousePointerClick",
-    title: "Clear CTA",
+    title: "Standard Software",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing. odio ea accusamus consectetur.",
+      "Interactive software responds smoothly to user actions, making everyday digital tasks intuitive, engaging, and effortless.",
   },
   {
     icon: "Newspaper",
-    title: "Clear Headline",
+    title: "Reports",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur.",
+      "Centralized logs and clear report management help teams track issues, audit activity, and improve reliability.",
   },
 ];
 
@@ -51,17 +51,15 @@ export const FeaturesSection = () => {
   return (
     <section id="features" className="container py-24 sm:py-32">
       <h2 className="text-lg text-primary text-center mb-2 tracking-wider">
-        Features
+        My Specialties
       </h2>
 
       <h2 className="text-3xl md:text-4xl text-center font-bold mb-4">
-        What Makes Us Different
+        What Makes Me Different from Others
       </h2>
 
       <h3 className="md:w-1/2 mx-auto text-xl text-center text-muted-foreground mb-8">
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatem
-        fugiat, odit similique quasi sint reiciendis quidem iure veritatis optio
-        facere tenetur.
+        I am a highly skilled and versatile web developer with expertise in both front-end and back-end development and version control using git and git-hub.
       </h3>
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

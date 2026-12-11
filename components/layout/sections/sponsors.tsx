@@ -12,31 +12,27 @@ interface sponsorsProps {
 const sponsors: sponsorsProps[] = [
   {
     icon: "Crown",
-    name: "Acmebrand",
+    name: "Java",
   },
   {
     icon: "Vegan",
-    name: "Acmelogo",
+    name: "JavaScript",
   },
   {
     icon: "Ghost",
-    name: "Acmesponsor",
+    name: "MySQL",
   },
   {
     icon: "Puzzle",
-    name: "Acmeipsum",
+    name: "Git & GitHub",
   },
   {
     icon: "Squirrel",
-    name: "Acme",
+    name: "ServiceNow",
   },
   {
     icon: "Cookie",
-    name: "Accmee",
-  },
-  {
-    icon: "Drama",
-    name: "Acmetech",
+    name: "Eclipse",
   },
 ];
 
@@ -44,7 +40,7 @@ export const SponsorsSection = () => {
   return (
     <section id="sponsors" className="max-w-[75%] mx-auto pb-24 sm:pb-32">
       <h2 className="text-lg md:text-xl text-center mb-6">
-        Our Platinum Sponsors
+        Skills and Technologies I have worked with 
       </h2>
 
       <div className="mx-auto">

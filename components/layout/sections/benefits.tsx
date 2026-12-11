@@ -11,27 +11,27 @@ interface BenefitsProps {
 const benefitList: BenefitsProps[] = [
   {
     icon: "Blocks",
-    title: "Build Brand Trust",
+    title: "Java",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "Java boot is the industry standard for handling backend logic, user authentication, and database connections.",
   },
   {
     icon: "LineChart",
-    title: "More Leads",
+    title: "Javascript",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam, natus consectetur.",
+      "Adds features like dark/light mode toggles, animated skill bars, filterable project galleries, and interactive contact forms.",
   },
   {
     icon: "Wallet",
-    title: "Higher Conversions",
+    title: "Python",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus consectetur. A odio velit cum aliquam",
+      "Flask and FastAPI are lightweight choices if you want a personal site with a working contact form, analytics, or a simple API.",
   },
   {
     icon: "Sparkle",
-    title: "Test Marketing Ideas",
+    title: "SQL",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. A odio velit cum aliquam. Natus consectetur dolores.",
+      "SQL (Structured Query Language) used to store, query, and update data inside a relational database (such as PostgreSQL, MySQL, or SQLite).",
   },
 ];
 
@@ -43,12 +43,10 @@ export const BenefitsSection = () => {
           <h2 className="text-lg text-primary mb-2 tracking-wider">Benefits</h2>
 
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Your Shortcut to Success
+            Major Skills I Acquired in My Career Journey
           </h2>
           <p className="text-xl text-muted-foreground mb-8">
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Non
-            ducimus reprehenderit architecto rerum similique facere odit
-            deleniti necessitatibus quo quae.
+            I have acquired a diverse set of skills throughout my college, including proficiency in Java, JavaScript, Python, and SQL.
           </p>
         </div>
 

@@ -17,7 +17,7 @@ enum PopularPlan {
 interface PlanProps {
   title: string;
   popular: PopularPlan;
-  price: number;
+  price: string;
   description: string;
   buttonText: string;
   benefitList: string[];
@@ -25,48 +25,48 @@ interface PlanProps {
 
 const plans: PlanProps[] = [
   {
-    title: "Free",
+    title: "Daily",
     popular: 0,
-    price: 0,
+    price: "Free Time",
     description:
-      "Lorem ipsum dolor sit, amet ipsum consectetur adipisicing elit.",
-    buttonText: "Start Free Trial",
+      "In free time, I watch movies, listen to music, and explore new technologies to stay updated with the latest trends.",
+    buttonText: "Free Time",
     benefitList: [
-      "1 team member",
-      "1 GB storage",
-      "Upto 2 pages",
-      "Community support",
+      "listen to music",
+      "Hang out with friends",
+      "Watch movies",
+      "Explore new technologies",
       "AI assistance",
     ],
   },
   {
-    title: "Premium",
+    title: "Business Hours",
     popular: 1,
-    price: 45,
+    price: "Working Time",
     description:
-      "Lorem ipsum dolor sit, amet ipsum consectetur adipisicing elit.",
-    buttonText: "Get starterd",
+      "Building and deploying responsive webpages, testing features across browsers and environments.",
+    buttonText: "Business Hours",
     benefitList: [
-      "4 team member",
-      "8 GB storage",
-      "Upto 6 pages",
-      "Priority support",
+      "Building and deploying responsive webpages",
+      "Testing features across browsers and environments",
+      "Time management",
+      "Problem-solving",
       "AI assistance",
     ],
   },
   {
-    title: "Enterprise",
+    title: "Learning",
     popular: 0,
-    price: 120,
+    price: "Weekly",
     description:
-      "Lorem ipsum dolor sit, amet ipsum consectetur adipisicing elit.",
-    buttonText: "Contact US",
+      "Learning new programming languages, frameworks, and tools to enhance my skills and stay competitive in the tech industry.",
+    buttonText: "Learning",
     benefitList: [
-      "10 team member",
-      "20 GB storage",
-      "Upto 10 pages",
-      "Phone & email support",
-      "AI assistance",
+      "Learning new programming languages, frameworks, and tools",
+      "Enhancing my skills and staying competitive in the tech industry",
+      "Personalized learning paths",
+      "Hands-on projects and exercises",
+      "Cloud-based learning platforms",
     ],
   },
 ];
@@ -75,15 +75,15 @@ export const PricingSection = () => {
   return (
     <section className="container py-24 sm:py-32">
       <h2 className="text-lg text-primary text-center mb-2 tracking-wider">
-        Pricing
+        Hobbies
       </h2>
 
       <h2 className="text-3xl md:text-4xl text-center font-bold mb-4">
-        Get unlimitted access
+        Doing Unlimited Activites
       </h2>
 
       <h3 className="md:w-1/2 mx-auto text-xl text-center text-muted-foreground pb-14">
-        Lorem ipsum dolor sit amet consectetur adipisicing reiciendis.
+        Outside my software studies, I enjoy cooking, building and deploying responsive webpages, and testing features across browsers and environments.
       </h3>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-4">

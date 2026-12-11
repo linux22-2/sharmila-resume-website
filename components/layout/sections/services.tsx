@@ -17,25 +17,25 @@ interface ServiceProps {
 }
 const serviceList: ServiceProps[] = [
   {
-    title: "Custom Domain Integration",
+    title: "Full-Stack Integration",
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit adipisicing.",
+      "Bridging intuitive user interfaces with robust backend architectures for complete, end-to-end web solutions.",
     pro: 0,
   },
   {
-    title: "Social Media Integrations",
+    title: "Authentication & Security",
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestiae, dicta.",
+      "Implementing token-based login flows, data encryption, and input validation to protect user information.",
     pro: 0,
   },
   {
-    title: "Email Marketing Integrations",
-    description: "Lorem dolor sit amet adipisicing.",
+    title: "Automated Testing",
+    description: "Writing unit and integration tests to catch edge cases early and keep features stable.",
     pro: 0,
   },
   {
-    title: "SEO Optimization",
-    description: "Lorem ipsum dolor sit amet consectetur.",
+    title: "AI & Cloud Integration",
+    description: "Connecting modern cloud storage and intelligent APIs to add smart capabilities to everyday apps.",
     pro: 1,
   },
 ];
@@ -44,15 +44,14 @@ export const ServicesSection = () => {
   return (
     <section id="services" className="container py-24 sm:py-32">
       <h2 className="text-lg text-primary text-center mb-2 tracking-wider">
-        Services
+        Engineering Mindset
       </h2>
 
       <h2 className="text-3xl md:text-4xl text-center font-bold mb-4">
-        Grow Your Business
+        Built for Real-World Impact
       </h2>
       <h3 className="md:w-1/2 mx-auto text-xl text-center text-muted-foreground mb-8">
-        From marketing and sales to operations and strategy, we have the
-        expertise to help you achieve your goals.
+        Combining academic foundations in computer science with hands-on project execution to build reliable applications.
       </h3>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 

@@ -12,7 +12,7 @@ import { TeamSection } from "@/components/layout/sections/team";
 import { TestimonialSection } from "@/components/layout/sections/Intership";
 
 export const metadata = {
-  title: "Shadcn - Landing template",
+  title: "Sharmila - Resume",
   description: "Free Shadcn landing page for developers",
   openGraph: {
     type: "website",
@@ -24,7 +24,7 @@ export const metadata = {
         url: "https://res.cloudinary.com/dbzv9xfjp/image/upload/v1723499276/og-images/shadcn-vue.jpg",
         width: 1200,
         height: 630,
-        alt: "Shadcn - Landing template",
+        alt: "Sharmila - Resume",
       },
     ],
   },

@@ -35,7 +35,7 @@ export const HeroSection = () => {
 
           <div className="space-y-4 md:space-y-0 md:space-x-4">
             <Button className="w-5/6 md:w-1/4 font-bold group/arrow">
-             <a href="/Sharmila_S_Resume.pdf" download="Sharmila_S_Resume.pdf">
+             <a href="/SharmilaResume.pdf" download="Sharmila_S_Resume.pdf">
                  Download Resume
                 {/* <ArrowRight className="size-5 ml-2 group-hover/arrow:translate-x-1 transition-transform" /> */}
               </a>
